@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+3:I[39756,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"default"]
+4:I[37457,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"default"]
+e:I[68027,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"default"]
+:HL["/_next/static/chunks/bcf377c48a3a3406.css","style"]
+:HL["/fonts/Vazirmatn-Regular.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/Vazirmatn-Bold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:T7c0,!function(e,t,n){
+            try{
+              if(e.__ynLoaderInstalled)return;
+              e.__ynLoaderInstalled=1;
+              /* فیلتر وارنینگ‌های داخلیِ یکتانت (v2.7.0): bootstrap تحلیلیِ
+                 publisher.js/complete.js با هر راه‌اندازیِ بنر چند بار اجرا و
+                 «already loaded» هشدار می‌دهد؛ خودِ اسکریپت‌ها با فلگ
+                 yektanet_<id>_is_loaded عملکرد را dedupe می‌کنند و فقط صدای
+                 کنسول اضافه است — فقط همین دو پیامِ مشخص بی‌صدا می‌شود. */
+              if(!e.__ynWarnFilter){
+                e.__ynWarnFilter=1;
+                var __cw=console.warn;
+                console.warn=function(){
+                  var m=Array.prototype.join.call(arguments," ");
+                  if(/yektanet (analytics|script) is already loaded/i.test(m)){e.__ynFiltered=(e.__ynFiltered||0)+1;return}
+                  return __cw.apply(console,arguments);
+                };
+              }
+              e.yektanetAnalyticsObject=n,
+              e[n]=e[n]||function(){e[n].q.push(arguments)},
+              e[n].q=e[n].q||[];
+              var a=t.getElementsByTagName("head")[0],
+                  r=new Date,
+                  c="https://cdn.yektanet.ir/superscript-v2/FtkbhzPf/native-49288/yn_pub.js?v="
+                      +r.getFullYear().toString()+"0"+r.getMonth()+"0"+r.getDate()+"0"+r.getHours();
+              if(a.querySelector('script[src*="yn_pub.js"]'))return;
+              var s=t.createElement("link");
+              s.rel="preload",
+              s.as="script",
+              s.href=c,
+              a.appendChild(s);
+              var l=t.createElement("script");
+              l.async=!0,
+              l.src=c,
+              l.onerror=function(){},
+              a.appendChild(l);
+            }catch(_){}
+        }(window,document,"yektanet");0:{"P":null,"b":"7LhkrRfm6SrCKyFwKhUvx","c":["","_not-found"],"q":"","i":false,"f":[[["",{"children":["/_not-found",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/bcf377c48a3a3406.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/971a1ac255cb8a53.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2f236954d6a65e12.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/4007420a313837e8.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/19e73dc17a013ddf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","href":"/fonts/Vazirmatn-Regular.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}],["$","link",null,{"rel":"preload","href":"/fonts/Vazirmatn-Bold.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}],["$","script",null,{"id":"amp-ad-runtime","src":"https://cdn.ampproject.org/v0/amp-ad-0.1.js","async":true,"custom-element":"amp-ad"}],["$","script",null,{"id":"yektanet-native-loader","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"antialiased bg-background text-foreground","children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$L5","$L6"]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$L7","$L8","$L9","$La"]}]]}]]}],{"children":["$Lb",{"children":["$Lc",{},null,false,false]},null,false,false]},null,false,false],"$Ld",false]],"m":"$undefined","G":["$e","$undefined"],"S":true}
+f:I[12580,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"default"]
+10:I[65,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"default"]
+11:I[96567,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"Toaster"]
+12:I[79520,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],""]
+13:I[97367,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"MetadataBoundary"]
+5:["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}]
+6:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
+7:["$","$Lf",null,{}]
+8:["$","$L10",null,{}]
+9:["$","$L11",null,{}]
+a:["$","$L12",null,{"id":"ads-global","strategy":"afterInteractive","children":"!function(w,d){\n            try{\n              if(w.__mediaadLoaderInstalled)return;\n              w.__mediaadLoaderInstalled=1;\n              if(d.querySelector('script[src*=\"mediaad.org\"]'))return;\n              var head=d.getElementsByTagName(\"head\")[0];\n              var s=d.createElement(\"script\");\n              s.type=\"text/javascript\";\n              s.async=true;\n              s.src=\"https://s1.mediaad.org/serve/h18jy98tmm81-d.space-z.ai/loader.js\";\n              s.onerror=function(){};\n              head.appendChild(s);\n            }catch(_){}\n        }(window,document);"}]
+b:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+c:["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:children:1:props:children:0:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$5:props:style","children":404}],["$","div",null,{"style":"$6:props:style","children":["$","h2",null,{"style":"$6:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+d:["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no"}],["$","meta","2",{"name":"theme-color","content":"#0c0b09"}]]
+1a:I[27201,["/_next/static/chunks/971a1ac255cb8a53.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/4007420a313837e8.js","/_next/static/chunks/19e73dc17a013ddf.js"],"IconMark"]
+15:null
+19:[["$","title","0",{"children":"پرونده سیاه | بازی کارآگاهی با متهمان AI"}],["$","meta","1",{"name":"description","content":"بازی کارآگاهی پرونده سیاه با متهمان هوش مصنوعی، بازجویی صوتی، کو-آپ آنلاین و ۲۱۰ پرونده"}],["$","meta","2",{"name":"application-name","content":"پرونده سیاه"}],["$","link","3",{"rel":"manifest","href":"/manifest.json","crossOrigin":"$undefined"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"پرونده سیاه"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","link","7",{"rel":"icon","href":"/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/icon-192.png"}],["$","$L1a","9",{}]]

@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/bcf377c48a3a3406.css","style"]
+:HL["/fonts/Vazirmatn-Regular.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/Vazirmatn-Bold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+0:{"buildId":"7LhkrRfm6SrCKyFwKhUvx","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

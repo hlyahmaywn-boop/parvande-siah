@@ -1,0 +1,23 @@
+افکت‌های صوتی این پوشه — منبع و لایسنس
+=====================================
+
+بسته: 100 CC0 SFX (نسخه‌ی آپدیت‌شده)
+سازنده: rubberduck
+منبع: https://opengameart.org/content/100-cc0-sfx
+لایسنس: CC0 1.0 Universal (مالکیت عمومی — بدون نیاز به اجازه یا ذکر نام)
+
+فایل‌ها (تبدیل‌شده به MP3 مونو 44.1kHz با ffmpeg؛ clock-tick از
+machine_03.ogg تا 0.20 ثانیه بریده و fade شده است):
+
+  ui-click.mp3       ← switch_01.ogg       (کلیک رابط کاربری)
+  ui-success.mp3     ← bell_02.ogg         (موفقیت/سکه/رهایی)
+  ui-error.mp3       ← gong_02.ogg         (خطا/حکم نادرست)
+  ui-whoosh.mp3      ← paper_01.ogg        (تغییر تب/ورود صحنه — ورق‌خوردن)
+  stamp-thud.mp3     ← slam_01.ogg         (مهر حکم)
+  confession-hit.mp3 ← hit_03.ogg          (لحظه‌ی اعتراف)
+  clock-tick.mp3     ← machine_03.ogg      (تیک‌تاک ساعت بازجویی — بریده)
+  case-open.mp3      ← wooded_box_open.ogg (بازشدن جعبه‌ی پرونده)
+
+فونت‌های پوشه‌ی /fonts هم از مخزن رسمی گیت‌هاب rastikerdar/vazirmatn
+(نسخه v33.003) با لایسنس SIL OFL 1.1 گرفته شده‌اند — متن کامل لایسنس:
+public/fonts/OFL.txt
